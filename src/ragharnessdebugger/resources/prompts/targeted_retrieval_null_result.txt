@@ -1,0 +1,1 @@
+In the bounded BM25 residual candidate pool, no offered passage preview was ranked above none. This is a retrieval diagnostic, not proof that the contract is silent or that the hypothesis is false.

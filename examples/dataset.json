@@ -1,0 +1,18 @@
+{
+  "hypotheses": {
+    "h1": "The recipient may retain an archival copy.",
+    "h2": "The recipient must keep the information confidential."
+  },
+  "documents": [
+    {
+      "id": "example-a",
+      "text": "1. Confidentiality\nThe recipient must keep the information confidential.\n\n2. Retention\nOne archival copy may be retained.",
+      "labels": {"h1": "Entailment", "h2": "Entailment"}
+    },
+    {
+      "id": "example-b",
+      "text": "1. Return\nThe recipient must destroy all copies, including archival copies.\n\n2. Confidentiality\nThe recipient must keep the information confidential.",
+      "labels": {"h1": "Contradiction", "h2": "Entailment"}
+    }
+  ]
+}

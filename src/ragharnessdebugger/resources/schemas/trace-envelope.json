@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Historical harness trace envelope",
+  "description": "Structural envelope only. The auditor enforces semantic/provenance checks and reports historical omissions rather than silently filling them.",
+  "type": "object",
+  "required": [
+    "case_id",
+    "family",
+    "version",
+    "A0",
+    "packages",
+    "components"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string"
+    },
+    "family": {
+      "type": "string"
+    },
+    "version": {
+      "enum": [
+        "0.2.0-reviewed",
+        "0.4.1-reviewed"
+      ]
+    },
+    "done": {
+      "type": "boolean"
+    },
+    "A0": {
+      "type": "object"
+    },
+    "packages": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "components": {
+      "type": "object"
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "final": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

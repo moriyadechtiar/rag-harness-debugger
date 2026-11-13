@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "release_id": "paper-inputs-v1",
+  "publication_status": "public download location pending",
+  "scope": "paper versions 0.2.0-reviewed and 0.4.1-reviewed; 0.4.2 excluded",
+  "artifacts": [
+    {
+      "bundle": "audit-inputs",
+      "filename": "harnessdebugger-paper-audit-inputs-v1.zip",
+      "sha256": "73ddd18f292aa8809323f9c4596b5838367a1f57f6d03463db26a1126c131f3c",
+      "size_bytes": 133306079,
+      "file_count": 52595,
+      "uncompressed_bytes": 410693742,
+      "requires": []
+    },
+    {
+      "bundle": "evaluation-inputs",
+      "filename": "harnessdebugger-paper-evaluation-inputs-v1.zip",
+      "sha256": "5df5751f29dda2362c33bd0d27b5a9ea3f9f51af1d94b7f788d227e9f8c6a3a5",
+      "size_bytes": 12399818,
+      "file_count": 4569,
+      "uncompressed_bytes": 37434981,
+      "requires": [
+        "harnessdebugger-paper-audit-inputs-v1.zip"
+      ]
+    },
+    {
+      "bundle": "reporting-inputs",
+      "filename": "harnessdebugger-paper-reporting-inputs-v1.zip",
+      "sha256": "7d18a01271157ef07d5ba11dacfd1ed216864f542bb5da2e16f1a183e093926d",
+      "size_bytes": 530357,
+      "file_count": 50,
+      "uncompressed_bytes": 1629128,
+      "requires": [
+        "harnessdebugger-paper-audit-inputs-v1.zip",
+        "harnessdebugger-paper-evaluation-inputs-v1.zip"
+      ]
+    }
+  ]
+}

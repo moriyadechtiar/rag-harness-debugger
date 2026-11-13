@@ -1,0 +1,26 @@
+{
+  "scope": "paper versions 0.2.0-reviewed and 0.4.1-reviewed; 0.4.2 excluded",
+  "cohorts": {
+    "development": {
+      "first": "v5_reviewed_001",
+      "revised": "v6_dev_reviewed_001",
+      "executions_per_version": 800,
+      "audit": "reports/repair_audit/20261011T170514453445Z_e040695ccdc2",
+      "evaluation": "evaluation_with_labels_20261011T170518504514Z",
+      "audit_manifest_sha256": "e54426e8c17e2954e6aa56fe5b5f297773e71290ca6e547955d53e6b3a757229",
+      "evaluation_manifest_sha256": "15113acc9e5dbabe7c20ea794f764b0d7b9e8c79c337933264f0e8459045f2b8"
+    },
+    "replication": {
+      "first": "v5_replication_020_001",
+      "revised": "v6_replication_reviewed_001",
+      "executions_per_version": 748,
+      "audit": "reports/repair_audit/20261011T175336609678Z_34e2e33c8c2a",
+      "evaluation": "evaluation_with_labels_20261011T175340053937Z",
+      "audit_manifest_sha256": "44856940013befb21ff50ff21f217af4cd9577a1cd4b4c6eac32c01dfcbf9193",
+      "evaluation_manifest_sha256": "99327e4d741ac6da32acb0e0aff00ea63bf5377d05cdc5e9f56a157fba7ac338"
+    }
+  },
+  "baseline_comparison": "runs/c0_replication_comparison_001",
+  "figure_report": "reports/paper_figures/20261012T132832Z",
+  "baseline_manifest_sha256": "76e0922c1255df6a7eb5223417ee2c3be0e9dc28b6c76e2bac8bc9d10cad158b"
+}

@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ragharnessdebugger"
+version = "0.2.0a5"
+description = "Run, audit and replay agentic RAG repair for contract inference"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.10"
+authors = [{name = "Moriya Dechtiar"}]
+dependencies = []
+keywords = ["agentic RAG", "RAG repair", "provenance", "counterfactual replay", "ContractNLI"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+dev = ["ruff==0.14.3"]
+harness = ["rank-bm25==0.2.2", "numpy>=1.26,<3"]
+live = ["rank-bm25==0.2.2", "numpy>=1.26,<3", "openai==2.54.0", "httpx>=0.28,<1"]
+paper = ["numpy>=1.26,<3", "pandas>=2.2,<3", "matplotlib>=3.8,<4", "tabulate>=0.9,<1"]
+
+[project.scripts]
+ragharnessdebugger = "ragharnessdebugger.cli:main"
+
+[project.urls]
+Repository = "https://github.com/dechtiar/harnessDebuggerPreFlight"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ragharnessdebugger = ["resources/*.json", "resources/prompts/*.txt", "resources/schemas/*.json", "resources/configs/*.json", "harness/source_map.json"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

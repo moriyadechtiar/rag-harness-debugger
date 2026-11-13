@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use RagHarnessDebugger, please cite the paper."
+title: "RagHarnessDebugger"
+type: software
+authors:
+  - family-names: Dechtiar
+    given-names: Moriya
+  - family-names: Katz
+    given-names: Daniel Martin
+  - family-names: Bommarito
+    given-names: Michael
+  - family-names: Jaume
+    given-names: Sylvain
+  - family-names: Wang
+    given-names: Hongming
+repository-code: "https://github.com/dechtiar/harnessDebuggerPreFlight"
+version: 0.2.0a5
+license: Apache-2.0
+preferred-citation:
+  type: conference-paper
+  title: "RagHarnessDebugger: Jev-Guided Agentic RAG in Contract Inference Repair Auditing"
+  authors:
+    - family-names: Dechtiar
+      given-names: Moriya
+    - family-names: Katz
+      given-names: Daniel Martin
+    - family-names: Bommarito
+      given-names: Michael
+    - family-names: Jaume
+      given-names: Sylvain
+    - family-names: Wang
+      given-names: Hongming
+  year: 2026
+  url: "https://dmail-workshop.github.io/DMAIL2026/accepted-papers/"
+  notes: "Accepted at DMAIL 2026, the Second International Workshop on Data Mining and AI for Law at IEEE BigData 2026; forthcoming."

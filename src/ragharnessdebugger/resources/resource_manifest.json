@@ -1,0 +1,202 @@
+{
+  "files": [
+    {
+      "resource": "prompts/label_rubric.txt",
+      "harness_constant": "RUBRIC",
+      "sha256": "5216ab84db62e9f2876092012ab510d7a92e5e273287cd3971cc37788fdc2be5",
+      "used_by": [
+        "first",
+        "revised"
+      ],
+      "sources": [
+        {
+          "harness_version": "first",
+          "recorded_version": "0.2.0-reviewed",
+          "notebook": "runs/v5_reviewed_001/v5_inputs/code/16_final_harness.ipynb",
+          "notebook_sha256": "a09268892267884c5f536c5646bf01c4e79561c5e123cc768593a4abbe3ce2df"
+        },
+        {
+          "harness_version": "revised",
+          "recorded_version": "0.4.1-reviewed",
+          "notebook": "runs/v6_dev_reviewed_001/v5_inputs/code/18_final_harness.ipynb",
+          "notebook_sha256": "fccec050801539c6091c069c9c99e1847b88c48cba945be422ec5a74a316826c"
+        }
+      ]
+    },
+    {
+      "resource": "prompts/plain_reading.txt",
+      "harness_constant": "PLAIN_TASK",
+      "sha256": "57b5c84c922e1dc864493e19c4337b3cf95bd34c3c55cab76fd0f1a7592bd280",
+      "used_by": [
+        "first",
+        "revised"
+      ],
+      "sources": [
+        {
+          "harness_version": "first",
+          "recorded_version": "0.2.0-reviewed",
+          "notebook": "runs/v5_reviewed_001/v5_inputs/code/16_final_harness.ipynb",
+          "notebook_sha256": "a09268892267884c5f536c5646bf01c4e79561c5e123cc768593a4abbe3ce2df"
+        },
+        {
+          "harness_version": "revised",
+          "recorded_version": "0.4.1-reviewed",
+          "notebook": "runs/v6_dev_reviewed_001/v5_inputs/code/18_final_harness.ipynb",
+          "notebook_sha256": "fccec050801539c6091c069c9c99e1847b88c48cba945be422ec5a74a316826c"
+        }
+      ]
+    },
+    {
+      "resource": "prompts/structured_reading.txt",
+      "harness_constant": "STRUCT_TASK",
+      "sha256": "ff5a21dcd14f257b3d50418a711f003b4cf2abdd3e5c9a90eec25ba865ed5ed2",
+      "used_by": [
+        "first",
+        "revised"
+      ],
+      "sources": [
+        {
+          "harness_version": "first",
+          "recorded_version": "0.2.0-reviewed",
+          "notebook": "runs/v5_reviewed_001/v5_inputs/code/16_final_harness.ipynb",
+          "notebook_sha256": "a09268892267884c5f536c5646bf01c4e79561c5e123cc768593a4abbe3ce2df"
+        },
+        {
+          "harness_version": "revised",
+          "recorded_version": "0.4.1-reviewed",
+          "notebook": "runs/v6_dev_reviewed_001/v5_inputs/code/18_final_harness.ipynb",
+          "notebook_sha256": "fccec050801539c6091c069c9c99e1847b88c48cba945be422ec5a74a316826c"
+        }
+      ]
+    },
+    {
+      "resource": "prompts/citation_check.txt",
+      "harness_constant": "CIT_TASK",
+      "sha256": "371f2cee8b097bb5058e6f5fed8e73720502a2a00f23972878a43250706f2693",
+      "used_by": [
+        "first",
+        "revised"
+      ],
+      "sources": [
+        {
+          "harness_version": "first",
+          "recorded_version": "0.2.0-reviewed",
+          "notebook": "runs/v5_reviewed_001/v5_inputs/code/16_final_harness.ipynb",
+          "notebook_sha256": "a09268892267884c5f536c5646bf01c4e79561c5e123cc768593a4abbe3ce2df"
+        },
+        {
+          "harness_version": "revised",
+          "recorded_version": "0.4.1-reviewed",
+          "notebook": "runs/v6_dev_reviewed_001/v5_inputs/code/18_final_harness.ipynb",
+          "notebook_sha256": "fccec050801539c6091c069c9c99e1847b88c48cba945be422ec5a74a316826c"
+        }
+      ]
+    },
+    {
+      "resource": "prompts/counterexample_challenge.txt",
+      "harness_constant": "COUNTER_TASK",
+      "sha256": "7d4058f6e0699d1c699c9f3c3e0c20fcc2e6b8b4c16e954c1f988c6032ce3b2a",
+      "used_by": [
+        "first",
+        "revised"
+      ],
+      "sources": [
+        {
+          "harness_version": "first",
+          "recorded_version": "0.2.0-reviewed",
+          "notebook": "runs/v5_reviewed_001/v5_inputs/code/16_final_harness.ipynb",
+          "notebook_sha256": "a09268892267884c5f536c5646bf01c4e79561c5e123cc768593a4abbe3ce2df"
+        },
+        {
+          "harness_version": "revised",
+          "recorded_version": "0.4.1-reviewed",
+          "notebook": "runs/v6_dev_reviewed_001/v5_inputs/code/18_final_harness.ipynb",
+          "notebook_sha256": "fccec050801539c6091c069c9c99e1847b88c48cba945be422ec5a74a316826c"
+        }
+      ]
+    },
+    {
+      "resource": "prompts/inference_check.txt",
+      "harness_constant": "INFER_TASK",
+      "sha256": "24d82162ab37f11c3361869e630bb3d5857ce70f9f945e5f6985e823cf2f2ef7",
+      "used_by": [
+        "first",
+        "revised"
+      ],
+      "sources": [
+        {
+          "harness_version": "first",
+          "recorded_version": "0.2.0-reviewed",
+          "notebook": "runs/v5_reviewed_001/v5_inputs/code/16_final_harness.ipynb",
+          "notebook_sha256": "a09268892267884c5f536c5646bf01c4e79561c5e123cc768593a4abbe3ce2df"
+        },
+        {
+          "harness_version": "revised",
+          "recorded_version": "0.4.1-reviewed",
+          "notebook": "runs/v6_dev_reviewed_001/v5_inputs/code/18_final_harness.ipynb",
+          "notebook_sha256": "fccec050801539c6091c069c9c99e1847b88c48cba945be422ec5a74a316826c"
+        }
+      ]
+    },
+    {
+      "resource": "prompts/adjudication.txt",
+      "harness_constant": "ADJ_TASK",
+      "sha256": "878cad2128fb22793ee9efaadcdbb9ac34da1aebc75ad6c136aba7fbedb178db",
+      "used_by": [
+        "first",
+        "revised"
+      ],
+      "sources": [
+        {
+          "harness_version": "first",
+          "recorded_version": "0.2.0-reviewed",
+          "notebook": "runs/v5_reviewed_001/v5_inputs/code/16_final_harness.ipynb",
+          "notebook_sha256": "a09268892267884c5f536c5646bf01c4e79561c5e123cc768593a4abbe3ce2df"
+        },
+        {
+          "harness_version": "revised",
+          "recorded_version": "0.4.1-reviewed",
+          "notebook": "runs/v6_dev_reviewed_001/v5_inputs/code/18_final_harness.ipynb",
+          "notebook_sha256": "fccec050801539c6091c069c9c99e1847b88c48cba945be422ec5a74a316826c"
+        }
+      ]
+    },
+    {
+      "resource": "prompts/focused_reading.txt",
+      "harness_constant": "FOCUS_TASK",
+      "sha256": "83c4c6a167fe3f0c3c624741dee56227113c6265996ba4d9154c2e6d890a95ce",
+      "used_by": [
+        "revised"
+      ],
+      "sources": [
+        {
+          "harness_version": "revised",
+          "recorded_version": "0.4.1-reviewed",
+          "notebook": "runs/v6_dev_reviewed_001/v5_inputs/code/18_final_harness.ipynb",
+          "notebook_sha256": "fccec050801539c6091c069c9c99e1847b88c48cba945be422ec5a74a316826c"
+        }
+      ]
+    },
+    {
+      "resource": "prompts/targeted_retrieval_null_result.txt",
+      "harness_constant": "NULL_RESULT_NOTE",
+      "sha256": "c9612b08c8c9dc2d5617c753f8f2113915f82c50ee03aee1caecadf39b7066c1",
+      "used_by": [
+        "revised"
+      ],
+      "sources": [
+        {
+          "harness_version": "revised",
+          "recorded_version": "0.4.1-reviewed",
+          "notebook": "runs/v6_dev_reviewed_001/v5_inputs/code/18_final_harness.ipynb",
+          "notebook_sha256": "fccec050801539c6091c069c9c99e1847b88c48cba945be422ec5a74a316826c"
+        }
+      ]
+    },
+    {
+      "resource": "configs/models.json",
+      "source": "configs/v3/models.json",
+      "sha256": "1797de4a0a7833058250174674be5c9570020353036ef251af197e1af786ac43"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Citation check. Decide the hypothesis using ONLY the passages below, which another reader cited. If they do not explicitly establish or contradict the hypothesis, answer NotMentioned. Cite the decisive passage; rationale at most 40 words.

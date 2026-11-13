@@ -1,0 +1,5 @@
+graft docs
+graft examples
+graft maintainers
+include CITATION.cff CHANGELOG.md
+global-exclude __pycache__ *.py[cod]

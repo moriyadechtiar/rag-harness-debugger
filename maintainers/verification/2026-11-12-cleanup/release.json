@@ -1,0 +1,170 @@
+{
+  "schema_version": 2,
+  "record_kind": "snapshot_verification",
+  "verified_at": "2026-11-12T15:45:39.880321+00:00",
+  "package_version": "0.2.0a5",
+  "python": "3.12.14",
+  "scope_note": "Full-data cached repair, audit/reporting equivalence and offline regression tests for the source bytes below. Repair starts from frozen E0/A0; initial retrieval and live providers are not rerun in this verification.",
+  "previous_snapshot": "https://github.com/dechtiar/harnessDebuggerPreFlight/blob/012870de6bc89e77c8e2aabbe8b1bc366642c4d3/maintainers/verification/2026-11-11-dataset/release.json",
+  "source_tree_sha256": {
+    "src/ragharnessdebugger/__init__.py": "255b0dfa7aafe1b748f07dd4129da93b8a931a0ca133343c063a775fa918b54e",
+    "src/ragharnessdebugger/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/ragharnessdebugger/artifacts.py": "268274ac7fdb792ef07d37c7760d5db26081b6f409992a6cb23f942a2e359cc4",
+    "src/ragharnessdebugger/audit/__init__.py": "c2c9ed1bbc468d1a6bfa5dc2f7ca805a40c4ab2655aad507eb2aeca90db52115",
+    "src/ragharnessdebugger/audit/checks.py": "615c7f8bd255bb84fc66bd3d1127d118de9a72f4c177026ea837244fb6f171e6",
+    "src/ragharnessdebugger/audit/frozen_run.py": "505be34ae5adf517613b9afcec82183831210a0841ea293579f112ba89c87edf",
+    "src/ragharnessdebugger/audit/layer.py": "3b4f51cca6de59fcd726cd5714f90d759805d21e2c52379621d8313c8c1822d5",
+    "src/ragharnessdebugger/audit/replay.py": "5f9d2d515b0355945e73390ef5ba8238b88758917c9bd4bd5fd79a82392fd161",
+    "src/ragharnessdebugger/audit/rules.py": "3f11c31ce2ff06123f120314f4f86033f0d47ea1390cfb5821242fa99493b377",
+    "src/ragharnessdebugger/cli.py": "38ad47300bfced52873cead0772f4753044bfb7f3ce9666504fcc97900b5d9ba",
+    "src/ragharnessdebugger/data.py": "20f7e978326545535cc5258739574ffaaf542ba53b38af264e0e2c602df6e58b",
+    "src/ragharnessdebugger/demo.py": "583978fcc74f878ae6a900666a21c4b4a540db3b20b3f4a9d69119a90f180c60",
+    "src/ragharnessdebugger/evaluation.py": "41a44cc1f8fb9ab72432df9f0af12fd61d7b2ec07f561096344876c8aa3b4ea2",
+    "src/ragharnessdebugger/harness/__init__.py": "2d482968910e7eec335882119999fa77500d503922e39197bdd3231cc4074fe6",
+    "src/ragharnessdebugger/harness/clients.py": "fb85a6cab422334cc104c4657b41b307e2e2a3763b5442c0c65e30cede142e31",
+    "src/ragharnessdebugger/harness/config.py": "f220293dee73b9bb946063f93f2f0f1e6a37c3101377d949edcf93d3fa4ca5b7",
+    "src/ragharnessdebugger/harness/core.py": "284193cb4f289523ab92a9a4b7bccb741387d8a278e61bfc5e4ce2dd22269b6e",
+    "src/ragharnessdebugger/harness/dataset.py": "bf3f95755615b2d6b14880ec2c64107fd8e64fb546a83a8e1e70a1e013c5ec73",
+    "src/ragharnessdebugger/harness/evidence.py": "e9e143a555ae2070c1072c15acef2523ff3a3c2ccc82005f200ff5ebb70266d2",
+    "src/ragharnessdebugger/harness/first.py": "8c625294a1180214f43f16c565e1fdce46757e213e9249cf0002265c64ccabbe",
+    "src/ragharnessdebugger/harness/jev.py": "6fbad03e185c092856e1f1e8ddad7930163a151c99ecb867cb0f3f1aefd2c1f2",
+    "src/ragharnessdebugger/harness/live.py": "92cc83b3530b633d5a99d4ce47ffa4ca4ae65fd42b271fd6daa03f06e85d1e40",
+    "src/ragharnessdebugger/harness/mechanics.py": "a8a783ff998156d4f5923ea3de6dc5275231e67049f18b0e4b40c5e89d6f8c44",
+    "src/ragharnessdebugger/harness/pipeline.py": "5d7106c4488929092aa1d977388d4b61895dbe9c0a9963db2251f732d3f48109",
+    "src/ragharnessdebugger/harness/providers.py": "dc188034cce1e33722f5810246ed78366df868729d9df6ca88c132d689dfe9ed",
+    "src/ragharnessdebugger/harness/revised.py": "40c6dab2d5af51bd2b0f0ba72aa0d40780b2db6a44292ffacd84361b3874e2b4",
+    "src/ragharnessdebugger/harness/runner.py": "a3d44d96d30d62e555362602842f9b5ac7e87d42ea06c806c0fc8051efe9c838",
+    "src/ragharnessdebugger/harness/runtime.py": "d5af39eb7865c094866d8503e9e2315142cddc58bde747d36283e4efa77734bb",
+    "src/ragharnessdebugger/harness/source_map.json": "059a78a891b17231a059ba96b34a17af2aeb0d3eabb6fe58a0aeaac903320fc8",
+    "src/ragharnessdebugger/harness/transport.py": "56d767b7c3c911402e94db2884d84c2e6c0e4b090283e5046cee8e351ddb5d77",
+    "src/ragharnessdebugger/paper/__init__.py": "ad137e6800e0c122b2d8d9b85e1ea796c846cd23da80c00c8c0fc70bd7685b10",
+    "src/ragharnessdebugger/paper/baselines.py": "43b922394002b6328de47e9c6810348b9821ce2b4740037d33fde394cbdde35e",
+    "src/ragharnessdebugger/paper/bootstrap.py": "bf982763987745ec184275064d9ea2787d128d0b83935c71dcb9ff5c4d165b3a",
+    "src/ragharnessdebugger/paper/figures.py": "7c6b34f96be7b8253a8e1afd4572fbb015235c2af837104848150c81884a4abe",
+    "src/ragharnessdebugger/paper/followups.py": "e29925407fd25a006e112ec6b839639b633b79e2a9dfa8d52275dc5e08b96425",
+    "src/ragharnessdebugger/paper/inputs.py": "648c6b7c39a7b3ddb6ddc1dfe01cd2bc756761aa02a8f309d2188aac7f868cfa",
+    "src/ragharnessdebugger/paper/labeled_evaluation.py": "180ef3b055dc7e5bc6ac59e1ea265ce272466818b268c6a53902577973e0ecb6",
+    "src/ragharnessdebugger/paper/numbers.py": "87e2f8bb607bcea723b919b884837332fff9f9bd9814cb57399ce221fa40aafc",
+    "src/ragharnessdebugger/paper/pins.py": "833e24e66a281f084286e7529e5749bd41d3d922259b0c229109647dff60abbb",
+    "src/ragharnessdebugger/paper/reproduce.py": "7ed326a57e335596da881f8858b1625320ab68b690cd974158ecdf72a9ac4817",
+    "src/ragharnessdebugger/paper/tables.py": "d7f61a6a03cbf3a21820edf6a1dfc4fbd22ce80a566389737915c97550336086",
+    "src/ragharnessdebugger/paper/verification.py": "e3e513e74f18f752b79b9060549a3cc55bb73aac7ac3678b4971af5e514942eb",
+    "src/ragharnessdebugger/resources/configs/models.json": "1797de4a0a7833058250174674be5c9570020353036ef251af197e1af786ac43",
+    "src/ragharnessdebugger/resources/data_catalog.json": "940a71a8189588a6d26f030d1370ea541e6f1cc05f3c68a0e0fd4ab92c3b47e9",
+    "src/ragharnessdebugger/resources/paper.json": "13634e2bf7716f6185580affa2329e4a98375ad5e458af8f3013be118e80846f",
+    "src/ragharnessdebugger/resources/paper_reference.json": "982aaffbb4f1473d04fba85e3614f36982af87f332042417d9d1c79c4e05e07a",
+    "src/ragharnessdebugger/resources/prompts/adjudication.txt": "878cad2128fb22793ee9efaadcdbb9ac34da1aebc75ad6c136aba7fbedb178db",
+    "src/ragharnessdebugger/resources/prompts/citation_check.txt": "371f2cee8b097bb5058e6f5fed8e73720502a2a00f23972878a43250706f2693",
+    "src/ragharnessdebugger/resources/prompts/counterexample_challenge.txt": "7d4058f6e0699d1c699c9f3c3e0c20fcc2e6b8b4c16e954c1f988c6032ce3b2a",
+    "src/ragharnessdebugger/resources/prompts/focused_reading.txt": "83c4c6a167fe3f0c3c624741dee56227113c6265996ba4d9154c2e6d890a95ce",
+    "src/ragharnessdebugger/resources/prompts/inference_check.txt": "24d82162ab37f11c3361869e630bb3d5857ce70f9f945e5f6985e823cf2f2ef7",
+    "src/ragharnessdebugger/resources/prompts/label_rubric.txt": "5216ab84db62e9f2876092012ab510d7a92e5e273287cd3971cc37788fdc2be5",
+    "src/ragharnessdebugger/resources/prompts/plain_reading.txt": "57b5c84c922e1dc864493e19c4337b3cf95bd34c3c55cab76fd0f1a7592bd280",
+    "src/ragharnessdebugger/resources/prompts/structured_reading.txt": "ff5a21dcd14f257b3d50418a711f003b4cf2abdd3e5c9a90eec25ba865ed5ed2",
+    "src/ragharnessdebugger/resources/prompts/targeted_retrieval_null_result.txt": "c9612b08c8c9dc2d5617c753f8f2113915f82c50ee03aee1caecadf39b7066c1",
+    "src/ragharnessdebugger/resources/resource_manifest.json": "a2dd9faa36dd0cf768556283dd83d6a636040fc8fda1864ffa2e7e2d56995352",
+    "src/ragharnessdebugger/resources/schemas/finding.json": "f70c718439deb962192840dabd6b43b9b15c38a9831c6812a265d6ce1095fc52",
+    "src/ragharnessdebugger/resources/schemas/trace-envelope.json": "26a5bbfb6aa7438c2267cdea6b91e6a2d27f7499df18b639866b9613a3a41c15"
+  },
+  "pyproject_sha256": "c8f21712b019e02a6a2b6864424be6e28752fc763ccfcd8445bae5e31e21d587",
+  "harness_equivalence": {
+    "executions": 3096,
+    "matches": 3096,
+    "mismatches": 0,
+    "cache_boundaries": 0,
+    "new_inference_calls": 0,
+    "runs": [
+      {
+        "source_run": "v5_reviewed_001",
+        "executions": 800,
+        "matches": 800,
+        "mismatches": 0,
+        "cache_boundaries": 0,
+        "new_inference_calls": 0
+      },
+      {
+        "source_run": "v6_dev_reviewed_001",
+        "executions": 800,
+        "matches": 800,
+        "mismatches": 0,
+        "cache_boundaries": 0,
+        "new_inference_calls": 0
+      },
+      {
+        "source_run": "v5_replication_020_001",
+        "executions": 748,
+        "matches": 748,
+        "mismatches": 0,
+        "cache_boundaries": 0,
+        "new_inference_calls": 0
+      },
+      {
+        "source_run": "v6_replication_reviewed_001",
+        "executions": 748,
+        "matches": 748,
+        "mismatches": 0,
+        "cache_boundaries": 0,
+        "new_inference_calls": 0
+      }
+    ],
+    "comparison_exclusions": [
+      "completed_utc",
+      "component_timing",
+      "created_utc",
+      "event_head",
+      "events",
+      "implementation_hash",
+      "last_segment_seconds"
+    ]
+  },
+  "audit_equivalence": {
+    "cases": 3096,
+    "findings": 17635,
+    "replay_records": 15480,
+    "all_match": true,
+    "comparison": "Multisets of complete canonical records; test_audit_equivalence"
+  },
+  "reporting": {
+    "frozen_reference_comparisons": 35,
+    "frozen_references_match": true,
+    "printed_numbers_checked": 106,
+    "printed_numbers_match": true
+  },
+  "tests": {
+    "run": 87,
+    "passed": 87,
+    "skipped": 0,
+    "command": "RAGHARNESSDEBUGGER_DATA=DATA_ROOT python -m unittest discover -s tests -v",
+    "log_sha256": "e31852cf0684370dfd08196fc973b80ad720028aef83bc67369827a8f6bd9b7a"
+  },
+  "runtime_guards": {
+    "normal_python": true,
+    "optimized_python": true,
+    "checks": [
+      "inference response schema",
+      "resume input and version",
+      "resume implementation",
+      "saved package identity",
+      "evidence source membership",
+      "malformed Jev choice"
+    ]
+  },
+  "lint": {
+    "ruff_version": "0.14.3",
+    "check_passed": true,
+    "format_passed": true
+  },
+  "new_inference_calls": 0,
+  "packaging_amendments": [
+    {
+      "recorded_at": "2026-11-12T20:03:33.159363+00:00",
+      "reason": "Change software licensing from MIT to Apache-2.0 and ship LICENSE and NOTICE.",
+      "previous_pyproject_sha256": "244f044fd7016c81495a9a784274a4799be672f995d30fa0b7f7d092d0b18890",
+      "pyproject_sha256": "c8f21712b019e02a6a2b6864424be6e28752fc763ccfcd8445bae5e31e21d587",
+      "packaged_source_unchanged": true,
+      "wheel_and_sdist_license_metadata_verified": true,
+      "license_and_notice_included": true,
+      "research_verification_rerun": false
+    }
+  ]
+}

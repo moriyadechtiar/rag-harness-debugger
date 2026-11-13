@@ -1,0 +1,1 @@
+{"case_id":"test:47:nda-12","component":"COUNTER_STRUCT_E0","elapsed_seconds":0.001405383001838345,"error":null,"phase":"finished","pipeline_family":"openai","reader_family":"gemini","request_key":"2042232f81e7179f9a559a16819ea4ea67af9df4daff2126c6c7448e03e7382e","role":"COUNTER","stage":"revision","use_id":"ed05479c626e994f053cf34e1e588c29f93417b7b27fd914a7e1d4fe30ffdda7"}

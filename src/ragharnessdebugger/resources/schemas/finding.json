@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HarnessDebugger finding",
+  "type": "object",
+  "required": [
+    "run",
+    "case_id",
+    "family",
+    "check",
+    "type",
+    "stage",
+    "code",
+    "records",
+    "explanation",
+    "trace",
+    "auditor_version",
+    "rules_hash",
+    "finding_id"
+  ],
+  "properties": {
+    "run": {
+      "type": "string"
+    },
+    "case_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "family": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "check": {
+      "type": "string"
+    },
+    "type": {
+      "enum": [
+        "violation",
+        "structural_limitation",
+        "policy_difference",
+        "policy_warning",
+        "warning",
+        "unverifiable",
+        "report"
+      ]
+    },
+    "stage": {
+      "type": "string"
+    },
+    "code": {
+      "type": "string"
+    },
+    "records": {
+      "type": "object"
+    },
+    "explanation": {
+      "type": "string"
+    },
+    "trace": {
+      "type": "object"
+    },
+    "auditor_version": {
+      "type": "string"
+    },
+    "rules_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "finding_id": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "additionalProperties": true
+}
